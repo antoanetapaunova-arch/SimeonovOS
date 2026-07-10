@@ -1,0 +1,3 @@
+# Simeonov OS
+
+Initial project.
